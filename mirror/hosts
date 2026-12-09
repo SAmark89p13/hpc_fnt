@@ -1,4 +1,4 @@
-fnt_orid01@localhost slots=1
+fnt_orid01@148.226.145.191 slots=1
 fnt_orid02@148.226.145.192 slots=1
 fnt_orid03@148.226.145.193 slots=1
 fnt_orid04@148.226.145.194 slots=1
